@@ -40,7 +40,7 @@ applicable agreement for further details.
 	(input)
 	(rect 1496 8 1664 24)
 	(text "INPUT" (rect 125 0 153 10)(font "Arial" (font_size 6)))
-	(text "SW[1]" (rect 5 0 36 12)(font "Arial" ))
+	(text "SW[1]" (rect 5 0 35 12)(font "Arial" ))
 	(pt 168 8)
 	(drawing
 		(line (pt 84 12)(pt 109 12))
@@ -57,7 +57,7 @@ applicable agreement for further details.
 	(input)
 	(rect 1496 56 1664 72)
 	(text "INPUT" (rect 125 0 153 10)(font "Arial" (font_size 6)))
-	(text "SW[0]" (rect 5 0 36 12)(font "Arial" ))
+	(text "SW[0]" (rect 5 0 35 12)(font "Arial" ))
 	(pt 168 8)
 	(drawing
 		(line (pt 84 12)(pt 109 12))
@@ -119,6 +119,7 @@ applicable agreement for further details.
 		(line (pt 82 8)(pt 78 12))
 		(line (pt 78 12)(pt 82 8))
 	)
+	(annotation_block (location)(rect 624 -184 680 -168))
 )
 (pin
 	(output)
@@ -135,6 +136,7 @@ applicable agreement for further details.
 		(line (pt 82 8)(pt 78 12))
 		(line (pt 78 12)(pt 82 8))
 	)
+	(annotation_block (location)(rect 624 -168 680 -152))
 )
 (pin
 	(output)
@@ -151,6 +153,7 @@ applicable agreement for further details.
 		(line (pt 82 8)(pt 78 12))
 		(line (pt 78 12)(pt 82 8))
 	)
+	(annotation_block (location)(rect 624 -152 680 -136))
 )
 (pin
 	(output)
@@ -167,6 +170,7 @@ applicable agreement for further details.
 		(line (pt 82 8)(pt 78 12))
 		(line (pt 78 12)(pt 82 8))
 	)
+	(annotation_block (location)(rect 624 -136 680 -120))
 )
 (pin
 	(output)
@@ -183,6 +187,7 @@ applicable agreement for further details.
 		(line (pt 82 8)(pt 78 12))
 		(line (pt 78 12)(pt 82 8))
 	)
+	(annotation_block (location)(rect 624 -112 680 -96))
 )
 (pin
 	(output)
@@ -199,6 +204,7 @@ applicable agreement for further details.
 		(line (pt 82 8)(pt 78 12))
 		(line (pt 78 12)(pt 82 8))
 	)
+	(annotation_block (location)(rect 624 -96 680 -80))
 )
 (pin
 	(output)
@@ -215,6 +221,7 @@ applicable agreement for further details.
 		(line (pt 82 8)(pt 78 12))
 		(line (pt 78 12)(pt 82 8))
 	)
+	(annotation_block (location)(rect 624 -80 680 -64))
 )
 (pin
 	(output)
@@ -231,6 +238,7 @@ applicable agreement for further details.
 		(line (pt 82 8)(pt 78 12))
 		(line (pt 78 12)(pt 82 8))
 	)
+	(annotation_block (location)(rect 624 -64 680 -48))
 )
 (pin
 	(output)
@@ -247,6 +255,7 @@ applicable agreement for further details.
 		(line (pt 82 8)(pt 78 12))
 		(line (pt 78 12)(pt 82 8))
 	)
+	(annotation_block (location)(rect 624 -48 680 -32))
 )
 (pin
 	(output)
@@ -263,6 +272,7 @@ applicable agreement for further details.
 		(line (pt 82 8)(pt 78 12))
 		(line (pt 78 12)(pt 82 8))
 	)
+	(annotation_block (location)(rect 624 -32 680 -16))
 )
 (pin
 	(output)
@@ -279,6 +289,7 @@ applicable agreement for further details.
 		(line (pt 82 8)(pt 78 12))
 		(line (pt 78 12)(pt 82 8))
 	)
+	(annotation_block (location)(rect 632 -8 688 8))
 )
 (pin
 	(output)
@@ -295,6 +306,7 @@ applicable agreement for further details.
 		(line (pt 82 8)(pt 78 12))
 		(line (pt 78 12)(pt 82 8))
 	)
+	(annotation_block (location)(rect 632 8 688 24))
 )
 (symbol
 	(rect 264 96 488 304)
@@ -1273,7 +1285,7 @@ applicable agreement for further details.
 	)
 )
 (symbol
-	(rect 1728 0 1776 32)
+	(rect 1720 -8 1768 24)
 	(text "NOT" (rect 1 0 21 10)(font "Arial" (font_size 6)))
 	(text "inst31" (rect 3 21 32 33)(font "Arial" ))
 	(port
@@ -1298,7 +1310,7 @@ applicable agreement for further details.
 	)
 )
 (symbol
-	(rect 1728 48 1776 80)
+	(rect 1720 40 1768 72)
 	(text "NOT" (rect 1 0 21 10)(font "Arial" (font_size 6)))
 	(text "inst32" (rect 3 21 32 33)(font "Arial" ))
 	(port
@@ -2242,14 +2254,6 @@ applicable agreement for further details.
 	(pt 1928 456)
 )
 (connector
-	(pt 1808 8)
-	(pt 1808 16)
-)
-(connector
-	(pt 1776 16)
-	(pt 1808 16)
-)
-(connector
 	(pt 1888 16)
 	(pt 1856 16)
 )
@@ -2328,76 +2332,8 @@ applicable agreement for further details.
 	(pt 1824 8)
 )
 (connector
-	(pt 1824 8)
-	(pt 1808 8)
-)
-(connector
-	(pt 1808 64)
-	(pt 1808 80)
-)
-(connector
-	(pt 1808 80)
-	(pt 1888 80)
-)
-(connector
-	(pt 1776 64)
-	(pt 1808 64)
-)
-(connector
 	(pt 1808 64)
 	(pt 1856 64)
-)
-(connector
-	(pt 1704 16)
-	(pt 1704 152)
-)
-(connector
-	(pt 1728 16)
-	(pt 1704 16)
-)
-(connector
-	(pt 1704 16)
-	(pt 1664 16)
-)
-(connector
-	(pt 1872 152)
-	(pt 1872 232)
-)
-(connector
-	(pt 1704 152)
-	(pt 1872 152)
-)
-(connector
-	(pt 1872 152)
-	(pt 1888 152)
-)
-(connector
-	(pt 1872 232)
-	(pt 1888 232)
-)
-(connector
-	(pt 1664 64)
-	(pt 1672 64)
-)
-(connector
-	(pt 1672 64)
-	(pt 1728 64)
-)
-(connector
-	(pt 1672 240)
-	(pt 1888 240)
-)
-(connector
-	(pt 1672 64)
-	(pt 1672 160)
-)
-(connector
-	(pt 1672 160)
-	(pt 1672 240)
-)
-(connector
-	(pt 1672 160)
-	(pt 1888 160)
 )
 (connector
 	(pt 2016 112)
@@ -2769,6 +2705,82 @@ applicable agreement for further details.
 	(pt 440 0)
 	(pt 440 48)
 )
+(connector
+	(pt 1704 152)
+	(pt 1888 152)
+)
+(connector
+	(pt 1704 16)
+	(pt 1664 16)
+)
+(connector
+	(pt 1704 232)
+	(pt 1888 232)
+)
+(connector
+	(pt 1704 152)
+	(pt 1704 232)
+)
+(connector
+	(pt 1696 64)
+	(pt 1664 64)
+)
+(connector
+	(pt 1696 240)
+	(pt 1888 240)
+)
+(connector
+	(pt 1704 8)
+	(pt 1720 8)
+)
+(connector
+	(pt 1768 8)
+	(pt 1824 8)
+)
+(connector
+	(pt 1704 8)
+	(pt 1704 16)
+)
+(connector
+	(pt 1704 16)
+	(pt 1704 152)
+)
+(connector
+	(pt 1808 56)
+	(pt 1768 56)
+)
+(connector
+	(pt 1696 56)
+	(pt 1720 56)
+)
+(connector
+	(pt 1696 56)
+	(pt 1696 64)
+)
+(connector
+	(pt 1808 160)
+	(pt 1888 160)
+)
+(connector
+	(pt 1808 56)
+	(pt 1808 64)
+)
+(connector
+	(pt 1808 64)
+	(pt 1808 160)
+)
+(connector
+	(pt 1888 80)
+	(pt 1696 80)
+)
+(connector
+	(pt 1696 64)
+	(pt 1696 80)
+)
+(connector
+	(pt 1696 80)
+	(pt 1696 240)
+)
 (junction (pt 640 224))
 (junction (pt 640 352))
 (junction (pt 1160 56))
@@ -2789,10 +2801,6 @@ applicable agreement for further details.
 (junction (pt 1648 464))
 (junction (pt 1824 8))
 (junction (pt 1808 64))
-(junction (pt 1704 16))
-(junction (pt 1872 152))
-(junction (pt 1672 64))
-(junction (pt 1672 160))
 (junction (pt 408 -176))
 (junction (pt 408 -160))
 (junction (pt 408 -144))
@@ -2802,3 +2810,7 @@ applicable agreement for further details.
 (junction (pt 440 -40))
 (junction (pt 440 -16))
 (junction (pt 440 0))
+(junction (pt 1704 16))
+(junction (pt 1704 152))
+(junction (pt 1696 64))
+(junction (pt 1696 80))
